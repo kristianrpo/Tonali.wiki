@@ -50,7 +50,7 @@ For the naming of the branches, the following structure is followed:
 
     docs(github): add pull request template and branch/commit naming guidelines
 
-#### Tools
+### Tools
 There are tools that facilitate the creation of commits under the nomenclature established for the project, among them you can use "[Commitlint][2]", which allows to structure the commit message in a simple and fast way.
 
 ### More information
