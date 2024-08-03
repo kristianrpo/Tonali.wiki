@@ -1,4 +1,4 @@
-# Week of July 29 through August 3
+# Week of July 29
 
 ### Attendees
 - Kristian Restrepo
