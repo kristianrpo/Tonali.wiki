@@ -1,4 +1,2 @@
 ## UML Class Diagram
-<div align = "center">
-<img src = "https://i.imgur.com/7RpgYqe.png" width= 800 alt = "UML"/>
-</div>
+![Diagrama Clases](https://github.com/user-attachments/assets/99b87096-c31c-4597-82c5-c1e7036a0b23)
