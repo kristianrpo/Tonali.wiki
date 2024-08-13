@@ -49,3 +49,33 @@ The following user stories were assigned, which each team member will refine opt
 
 ### Conclusion
 The foundations for starting the project were established, defining the technologies, styles, and methodologies to follow. Clear and specific tasks were assigned to each team member with the intention of starting development immediately and reviewing progress in the planned weekly meetings.
+
+# Week of August 05
+**Date:** August 9, 2024
+
+**Time:** 12:00 PM
+
+### Attendees
+- Kristian Restrepo
+- Ana Rodriguez
+- Evelyn Zapata
+
+### Introduction
+The objective of this meeting was to verify, correct, and estimate the user stories for the project.
+
+### Estimation
+We established a pivot to reference the time needed for user stories, using the CRUD functionality with complete function and design as a benchmark. This was assigned 5 days, which will serve as a reference for other tasks.
+
+### User Stories Correction
+Some user stories required corrections to improve the features and make them more accurate. These corrections include:
+- Reviews Management with AI.
+- **Account Management:** Adjustments to attributes, including input validators, fixing the redirection for logged-in users, and resolving issues in the colorimetry module.
+- **Search Functionality:** Integrate a product view panel for customers.
+
+### Tasks to be Completed
+- Review and update the diagram stock.
+- Make the initial project structure.
+
+### Conclusions
+Progress was made in estimating and correcting several key project features, and upcoming tasks were defined to keep the project on schedule.
+
