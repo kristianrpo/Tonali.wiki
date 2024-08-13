@@ -51,8 +51,7 @@ The following user stories were assigned, which each team member will refine opt
 The foundations for starting the project were established, defining the technologies, styles, and methodologies to follow. Clear and specific tasks were assigned to each team member with the intention of starting development immediately and reviewing progress in the planned weekly meetings.
 
 # Week of August 05
-**Date:** August 9, 2024
-
+**Date:** August 9, 2024  
 **Time:** 12:00 PM
 
 ### Attendees
@@ -65,6 +64,7 @@ The objective of this meeting was to verify, correct, and estimate the user stor
 
 ### Estimation
 We established a pivot to reference the time needed for user stories, using the CRUD functionality with complete function and design as a benchmark. This was assigned 5 days, which will serve as a reference for other tasks.
+Based on that pivot, we estimated the time required for our 16 user stories.
 
 ### User Stories Correction
 Some user stories required corrections to improve the features and make them more accurate. These corrections include:
@@ -73,8 +73,8 @@ Some user stories required corrections to improve the features and make them mor
 - **Search Functionality:** Integrate a product view panel for customers.
 
 ### Tasks to be Completed
-- Review and update the diagram stock.
-- Make the initial project structure.
+- [ ] Review and update the diagram stock.
+- [ ] Make the initial project structure.
 
 ### Conclusions
 Progress was made in estimating and correcting several key project features, and upcoming tasks were defined to keep the project on schedule.
