@@ -73,7 +73,7 @@ Some user stories required corrections to improve the features and make them mor
 - **Search Functionality:** Integrate a product view panel for customers.
 
 ### Tasks to be Completed
-- [ ] Review and update the diagram stock.
+- [X] Review and update the diagram stock.
 - [ ] Make the initial project structure.
 
 ### Conclusions
