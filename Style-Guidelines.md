@@ -1,4 +1,4 @@
-## Branch Guidelines
+# Branch Guidelines
 A correct nomenclature of the branches makes it easier to find them and to relate them to the user stories established in the corresponding backlog or to the task in general.
 
 ### Basic Concepts
@@ -23,7 +23,7 @@ For the naming of the branches, the following structure is followed:
 #### Example
     branch: feature/add-authentication
 
-## Commit Guidelines
+# Commit Guidelines
 [Conventional Commit][1] is a naming standard for commit messages in Git. This standard defines a structured format for commit messages that helps to clearly and concisely understand what has been changed in the repository.
 
 ### Basic Concepts
@@ -56,7 +56,7 @@ There are tools that facilitate the creation of commits under the nomenclature e
 ### More information
 If you want to know other rules for creating commits or more types of commits, you can access to the "[Conventional commits][1]" page.
 
-## Code Guidelines
+# Code Guidelines
 
 This project follows the [PSR-12][3] standard for PHP and guidelines established for the project. Below are the main aspects of PSR-12 that should be followed to ensure consistent and high-quality code.
 
