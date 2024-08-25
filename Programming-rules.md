@@ -25,7 +25,7 @@ The rules are divided into categories to address different aspects of the projec
 ```
 
 ### Views
-- Each view must be called under the following structure 'controller_method_name.blade.php' And it must be located inside the folder with the name of the controller that calls it. If the folder with the controller name does not exist, create it inside the views folder and enter all the '.blade.php' associated with that controller there.
+- Each view must be called under the following structure 'controllerMethod.blade.php' And it must be located inside the folder with the name of the controller that calls it. If the folder with the controller name does not exist, create it inside the views folder and enter all the '.blade.php' associated with that controller there.
 - Do not use any PHP code in the views, only the [blade directives][1] or helpers. if you don’t find a directive or helper for a functionality you need to implement in a view file, it is because that functionality should not be implemented in the view.
 - Each view created must extend from 'layout.app'.
 - Each view must be formatted correctly. you can use the standard HTML formatter to do this.
@@ -45,7 +45,7 @@ The rules are divided into categories to address different aspects of the projec
     - update(): Handles the submission of the form to update an existing resource. For example, users.update should save the changes made to an existing user.
     - destroy(): Deletes a resource. For example, users.destroy should remove a specific user from the database.
 ### Routes
-- Each route must be associated with an alias. This alias should be defined in the following format: 'controller_name.controller_method'. 
+- Each route must be associated with an alias. This alias should be defined in the following format: 'controllerName.controllerMethod'. 
 - Each route must be associated with a controller method.
 - Routes must not have application logic in them.
 - Each route must be defined with string-based reference exclusively. For example:
