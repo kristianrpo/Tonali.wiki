@@ -22,6 +22,6 @@ Tonalí is an e-commerce platform for beauty products. It features standard shop
 [2]: https://github.com/kristianrpo
 [3]: https://github.com/EvelynZapata20
 [4]: https://github.com/kristianrpo/Tonali/wiki/Deliverables
-[5]: https://github.com/kristianrpo/Tonali/wiki/Style-Guidelines
-[6]: https://github.com/kristianrpo/Tonali/wiki/Programming-Guidelines
+[5]: https://github.com/kristianrpo/Tonali/wiki/Style-guidelines
+[6]: https://github.com/kristianrpo/Tonali/wiki/Programming-rules
 [7]: https://github.com/kristianrpo/Tonali/wiki/Weekly-meetings
