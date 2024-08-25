@@ -74,7 +74,7 @@ Some user stories required corrections to improve the features and make them mor
 
 ### Tasks to be Completed
 - [X] Review and update the diagram stock.
-- [ ] Make the initial project structure.
+- [X] Make the initial project structure.
 
 ### Conclusions
 Progress was made in estimating and correcting several key project features, and upcoming tasks were defined to keep the project on schedule.
