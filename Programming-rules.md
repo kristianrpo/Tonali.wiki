@@ -10,7 +10,6 @@ The rules are divided into categories to address different aspects of the projec
 - Models attributes must be accessed through their corresponding getters and setters.
 - Model methods must have return type and type in their arguments.
 - The validations corresponding to the attributes of the model must be performed in the model itself, and not in the controllers.
-- The models should be called as defined in the migration, but singular.
 - Each Laravel model must define its fillable property. The fillable property is an array that specifies which fields can be mass-assigned. This is important for security, as it prevents mass-assignment vulnerabilities.
 - Each model should include a comment at the top that describes its attributes. This includes the data type and its function or purpose within the model. For example:
 
