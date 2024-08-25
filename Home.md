@@ -1,5 +1,5 @@
 <h1 align = "center">
-Welcome to the Tonali wiki!
+Welcome to the Tonalí wiki!
 </h1>
 
 <div align="center"> 
@@ -16,6 +16,7 @@ Tonalí is an e-commerce platform for beauty products. It features standard shop
 - [Deliverables][4]
 - [Style guidelines][5]
 - [Programming rules][6]
+- [Weekly meetings][7]
 
 [1]: https://github.com/AnaSofiR
 [2]: https://github.com/kristianrpo
@@ -23,3 +24,4 @@ Tonalí is an e-commerce platform for beauty products. It features standard shop
 [4]: https://github.com/kristianrpo/Tonali/wiki/Deliverables
 [5]: https://github.com/kristianrpo/Tonali/wiki/Style-Guidelines
 [6]: https://github.com/kristianrpo/Tonali/wiki/Programming-Guidelines
+[7]: https://github.com/kristianrpo/Tonali/wiki/Weekly-meetings
