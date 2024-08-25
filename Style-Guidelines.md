@@ -48,58 +48,37 @@ For the naming of the branches, the following structure is followed:
     docs(github): add pull request template and branch/commit naming guidelines
 
 ### Tools
-There are tools that facilitate the creation of commits under the nomenclature established for the project, among them you can use "[Commitlint][2]", which allows to structure the commit message in a simple and fast way.
+There are tools that facilitate the creation of commits under the nomenclature established for the project, among them you can use [Commitlint][2], which allows to structure the commit message in a simple and fast way.
 
 ### More information
-If you want to know other rules for creating commits or more types of commits, you can access to the "[Conventional commits][1]" page.
+If you want to know other rules for creating commits or more types of commits, you can access to the [Conventional commits][1] page.
 
 # Code Guidelines
+### Laravel Pint
+Laravel Pint is an automatic code formatting and styling tool developed by the Laravel community. It is designed to consistently apply a set of coding style rules to the PHP files in a project, ensuring that the code is readable, maintainable, and adheres to recommended coding standards.
 
-This project follows the [PSR-12][3] standard for PHP and guidelines established for the project. Below are the main aspects of PSR-12 that should be followed to ensure consistent and high-quality code.
+### Standards Followed
 
-### Naming
-- File names must be in PascalCase.
-- Class names must be in PascalCase.
-- Method names must be in camelCase.
-- Variable names must be in camelCase.
+Laravel Pint is based on PHP-CS-Fixer, a popular PHP code formatter, and it follows the PSR-12 ([PHP Standard Recommendation 12][3]) guidelines. This standard is widely accepted in the PHP community and defines how code should be formatted to maintain consistency and clarity.
+The main rules include:
+- **Indentation:** Use of 4 spaces for indentation.
+- **Line Length:** Keeping lines of code to a maximum of 120 characters.
+- **Spacing:** Spaces around operators, after commas, and around parentheses in control statements.
+- **Braces:** Consistent placement of opening and closing braces in control statements and functions.
+- **Variable Names:** Use of camelCase for variable and method names.
+- **Namespace and Imports:** Consistent and ordered import of namespaces.
 
-### Control Structures
-- There MUST be one space after the control structure keyword.
-- There MUST NOT be a space after the opening parenthesis.
-- There MUST NOT be a space before the closing parenthesis.
-- There MUST be one space between the closing parenthesis and the opening brace.
-- The structure body MUST be indented once.
-- The body MUST be on the next line after the opening brace.
-- The closing brace MUST be on the next line after the body.
+### Usage
+To format the code in the project, Laravel Pint can be run with the following command on the root of the project:
 
-### Methods and Functions
-- Visibility MUST be declared on all methods.
-- Method and function names MUST NOT be declared with space after the method name. The opening brace MUST go on its own line, and the closing brace MUST go on the next line following the body. There MUST NOT be a space after the opening parenthesis, and there MUST NOT be a space before the closing parenthesis.
-- In the argument list, there MUST NOT be a space before each comma, and there MUST be one space after each comma.
-- Method and function arguments with default values MUST go at the end of the argument list.
-- When present, the abstract and final declarations MUST precede the visibility declaration.
-- When present, the static declaration MUST come after the visibility declaration.
-- When making a method or function call, there MUST NOT be a space between the method or function name and the opening parenthesis, there MUST NOT be a space after the opening parenthesis, and there MUST NOT be a space before the closing parenthesis. In the argument list, there MUST NOT be a space before each comma, and there MUST be one space after each comma.
+    ./vendor/bin/pint
 
-### Files
-- All PHP files MUST use the Unix LF (linefeed) line ending only.
-- All PHP files MUST end with a non-blank line, terminated with a single LF.
-- The closing ?> tag MUST be omitted from files containing only PHP.
+**Before pushing to the repository, be sure to use the corresponding laravel pint command to follow the code style**.
 
-### Lines
-- There MUST NOT be a hard limit on line length.
-- The soft limit on line length MUST be 120 characters.
-- Lines SHOULD NOT be longer than 80 characters; lines longer than that SHOULD be split into multiple subsequent lines of no more than 80 characters each.
-- There MUST NOT be trailing whitespace at the end of lines.
-- Blank lines MAY be added to improve readability and to indicate related blocks of code except where explicitly forbidden.
-- There MUST NOT be more than one statement per line.
-
-### Indenting
-- Code MUST use an indent of 4 spaces for each indent level, and MUST NOT use tabs for indenting.
-
-### More rules
-If you want to know more rules related to the standard, go to [PSR-12][3] documentation.
+### More information
+If you want to know more information about [Laravel Pint][4] you can access to its official documentation.
 
 [1]: https://www.conventionalcommits.org/en/v1.0.0/ 
 [2]: https://commitlint.io
 [3]: https://www.php-fig.org/psr/psr-12/
+[4]: https://laravel.com/docs/11.x/pint
