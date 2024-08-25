@@ -52,7 +52,7 @@ The rules are divided into categories to address different aspects of the projec
 Route::get('/reviews/create', 'App\Http\Controllers\ReviewController@create')->name('review.create');
 ```
 
-### General recommendations
+### General Recommendations
 - Do not repeat any line of code, follow the DRY principle.
 - Always use meaningful names for variables, methods, classes, etc.
 
