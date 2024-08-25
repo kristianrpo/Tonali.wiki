@@ -12,7 +12,7 @@ Tonalí is an e-commerce platform for beauty products. It features standard shop
 </div>
 
 
-## Additional Pages
+# Additional Pages
 - [Deliverables][4]
 - [Style guidelines][5]
 - [Programming rules][6]
