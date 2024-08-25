@@ -1,5 +1,5 @@
 # Deliverable #1 - MVC Architecture
-### 1. Team Logo
+### 1. Team Logo (Combination Mark)
 
 <div align="center">
 
