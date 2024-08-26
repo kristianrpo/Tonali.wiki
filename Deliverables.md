@@ -18,7 +18,7 @@
 
 <div align="center">
 
-![Class Diagram](https://github.com/user-attachments/assets/7ca1fe79-bfe4-4dd1-aeff-069fc97b4f42)
+![Class Diagram](https://github.com/user-attachments/assets/2ebb4a46-4484-435a-b1ab-33e5fed5128e)
 
 </div>
 
