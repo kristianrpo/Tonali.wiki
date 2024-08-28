@@ -79,3 +79,24 @@ Some user stories required corrections to improve the features and make them mor
 ### Conclusions
 Progress was made in estimating and correcting several key project features, and upcoming tasks were defined to keep the project on schedule.
 
+# Week of July 29
+
+### Attendees
+- Kristian Restrepo
+- Evelyn Zapata
+- Ana Sofia Rodriguez
+
+### Introduction
+The meeting was held to kick off the first iteration of the project for creating a virtual makeup store. We reviewed the initial project deliverable and distributed tasks for the documentation required in the first delivery. Additionally, user stories were divided into two iterations, prioritizing the MVP (Minimum Viable Product) for the first iteration.
+
+### Iteration Planning
+We divided the user stories into two iterations:
+
+- **First Iteration (MVP):** The first iteration will focus on developing the core functionalities needed for the MVP. This iteration will start on Monday, August 26, 2024.
+- **Second Iteration:** The remaining user stories, which involve enhancements and additional features, will be addressed in the second iteration.
+
+### Review of the First Deliverable
+During the meeting, we reviewed the progress on the first project deliverable. Several points were discussed to ensure the deliverable meets the project requirements.
+
+###Conclusions
+The meeting successfully established the iteration plan, reviewed the first project deliverable, and assigned tasks for its documentation.
