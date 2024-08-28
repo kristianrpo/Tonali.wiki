@@ -98,5 +98,5 @@ We divided the user stories into two iterations:
 ### Review of the First Deliverable
 During the meeting, we reviewed the progress on the first project deliverable. Several points were discussed to ensure the deliverable meets the project requirements.
 
-###Conclusions
+### Conclusions
 The meeting successfully established the iteration plan, reviewed the first project deliverable, and assigned tasks for its documentation.
