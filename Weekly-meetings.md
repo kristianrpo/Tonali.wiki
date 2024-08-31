@@ -79,7 +79,7 @@ Some user stories required corrections to improve the features and make them mor
 ### Conclusions
 Progress was made in estimating and correcting several key project features, and upcoming tasks were defined to keep the project on schedule.
 
-# Week of July 29
+# Week of August 19
 
 ### Attendees
 - Kristian Restrepo
