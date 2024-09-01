@@ -101,7 +101,7 @@ During the meeting, we reviewed the progress on the first project deliverable. S
 ### Conclusions
 The meeting successfully established the iteration plan, reviewed the first project deliverable, and assigned tasks for its documentation.
 
-# Week of August 19
+# Week of August 26
 
 ### Attendees
 - Evelyn Zapata
