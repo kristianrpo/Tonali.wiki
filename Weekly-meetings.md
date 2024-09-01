@@ -100,3 +100,28 @@ During the meeting, we reviewed the progress on the first project deliverable. S
 
 ### Conclusions
 The meeting successfully established the iteration plan, reviewed the first project deliverable, and assigned tasks for its documentation.
+
+# Week of August 19
+
+### Attendees
+- Evelyn Zapata
+- Ana Sofía Rodríguez
+- Kristian Restrepo
+
+### Introduction
+This meeting was held to ensure that all team members are aligned on the project's current status and upcoming tasks. The primary goals were to successfully set up the project on our local machines, refine the project description for submission, and assign specific responsibilities to each team member for the week ahead.
+
+### Project Setup on Local Machines
+Each attendee successfully set up and ran the project on their respective local machines to begin coding.
+
+### Project Description Refinement
+We refined the project description for the final submission, ensuring that all key aspects are well-defined and aligned with the project objectives.
+
+### Task Assignment for the Week
+
+- **Ana Sofía Rodríguez:** Admin account management.
+- **Evelyn Zapata:** Product management for the admin.
+- **Kristian Restrepo:** Product review management.
+
+### Conclusions
+Tasks were clearly defined, ensuring that each member knows their responsibilities for the week. We are confident that this structured approach will help us meet our project goals effectively and on time.
