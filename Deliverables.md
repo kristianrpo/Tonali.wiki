@@ -14,6 +14,8 @@
 
 ### 2. Final Verbal Model
 
+The project consists of the development of an online Colombian makeup store that, in addition to selling products, offers a unique functionality: the creation of personalized colorimetry profiles for each client. Users will be able to save characteristics such as their skin tone, skin undertone, eye color, hair color and specific needs such as skin type, which will allow the store to offer product recommendations tailored to their preferences. The scope of the project includes the development of a web page with integration of an ordering system, inventory management, product recommendation system based on colorimetry and user registration. The stakeholders involved in this project include customers seeking personalized shopping experiences, store administrators managing products and inventory, and a development team building the platform and recommendation system. The main benefit of this proposal is to offer a personalized shopping experience that increases customer satisfaction and loyalty, differentiating the store in the market while promoting Colombian products and facilitating purchase decisions for users.
+
 ### 3. Class Diagram
 
 <div align="center">
