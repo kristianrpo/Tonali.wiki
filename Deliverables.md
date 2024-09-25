@@ -25,3 +25,9 @@ The project consists of the development of an online Colombian makeup store that
 </div>
 
 ### 4. Architecture Diagram
+
+<div align="center">
+
+![Architecture Diagram](https://i.postimg.cc/25L2rYRb/Diagrama-en-blanco.png)
+
+</div>
