@@ -127,7 +127,20 @@ We refined the project description for the final submission, ensuring that all k
 Tasks were clearly defined, ensuring that each member knows their responsibilities for the week. We are confident that this structured approach will help us meet our project goals effectively and on time.
 
 # Week of September 2 to Week of September 16
-During these weeks, we made significant progress on the user stories defined in the project's backlog. The development focused on implementing key features, addressing bugs, and ensuring that all tasks aligned with the established priorities and milestones for the project, as well as ensuring good implementation practices.
+
+### Attendees
+- Evelyn Zapata
+- Ana Sofía Rodríguez
+- Kristian Restrepo
+
+### General aspects
+During these weeks, we made significant progress on the user stories defined in the project's backlog. The development focused on implementing key features, addressing bugs, and ensuring that all tasks aligned with the established priorities and milestones for the project, as well as ensuring good implementation practices. Additionally, we held multiple meetings to review the progress of the user stories and to resolve any errors or issues encountered during development.
 
 # Week of September 23
-In this week, we finalized details for the delivery 1 of the project for the course. Additionally, we held a meeting with Professor Daniel Correa from the university to gather valuable feedback on the project's progress and areas for improvement.
+### Attendees
+- Evelyn Zapata
+- Ana Sofía Rodríguez
+- Kristian Restrepo
+
+### General aspects
+In this week, we finalized details for the delivery 1 of the project for the course. We also held several meetings to ensure that all details were addressed and finalized. Additionally, we held a meeting with Professor Daniel Correa from the university to gather valuable feedback on the project's progress and areas for improvement.
