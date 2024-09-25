@@ -52,3 +52,6 @@ There are tools that facilitate the creation of commits under the nomenclature e
 
 ### More information
 If you want to know other rules for creating commits or more types of commits, you can access to the [Conventional commits][1] page.
+
+[1]: https://www.conventionalcommits.org/en/v1.0.0/
+[2]: https://commitlint.io
