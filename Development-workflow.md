@@ -1,3 +1,12 @@
+# Development workflow
+The project follows a branch-based workflow. Each branch represents a specific user story, feature, bug fix, or other code changes. Developers will create separate branches for each task to ensure isolation and maintain clean code.
+
+# Branch Structure
+The main branch contains the production-ready, stable code. All merges into the main branch must undergo a review process. Each feature or task is developed in its own branch, named according to a predefined convention (you can see the convention below). Additionally, commits made within the branches must follow the established commit conventions to ensure clarity and consistency in the project's history.
+
+# Code Review Process
+Before a branch can be merged into the main branch, it must pass a code review. A reviewer will ensure that code guidelines, programming rules and best practices are followed. The main branch is protected, meaning no direct commits or merges are allowed without review and approval. Once approved, the branch is merged into the main branch, ensuring a stable and functional codebase.
+
 # Branch Guidelines
 A `correct nomenclature` of the `branches` makes it easier to find them and to relate them to the user stories established in the corresponding backlog or to the task in general.
 
