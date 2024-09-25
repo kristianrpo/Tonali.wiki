@@ -7,6 +7,15 @@ The main branch contains the `production-ready`, stable code. All merges into th
 # Code Review Process
 Before a branch can be merged into the main branch, it must `pass a code review`. A reviewer will ensure that `code guidelines`, `programming rules` and `best practices` are followed. The main branch is `protected`, meaning no direct commits or merges are allowed without review and approval. Once `approved`, the branch is merged into the `main branch`, ensuring a stable and functional codebase.
 
+# Pull Request Template
+All pull requests `(PRs)` must adhere to a standardized PR template, which will appear automatically when creating a new PR. This template includes fields where developers must:
+
+- Provide a clear `description` of the changes made in the PR.
+- Fill out a `checklist` to ensure that the necessary best practices, coding guidelines and other aspects have been followed.
+- Add any `additional information` relevant to the PR, such as references to related issues, or screenshots.
+
+The template ensures consistency in the review process and provides reviewers with the necessary context to evaluate the code changes effectively.
+
 # Automated Notifications With P.A.
 To improve the development workflow, As an additional tool to support the review process, a Power Automate workflow has been set up externally. This workflow sends notifications to Microsoft Teams when the following events occur:
 - When a pull request (PR) is opened or closed and you are assigned as the reviewer.
