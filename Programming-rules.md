@@ -13,6 +13,8 @@ The rules are divided into categories to address different aspects of the projec
 - Each Laravel model must define its `fillable` property. The fillable property is an array that specifies which fields can be `mass-assigned`. This is important for security, as it prevents mass-assignment vulnerabilities. Additionally, when there are many fields that should be mass-assigned, you can use the `guarded` property instead.
 - Do not define the `setId` method in models, as the `id` field should not be `modifiable`.
 - Each model should include a comment at the top that `describes` its `attributes`. This includes the data type and its function or purpose within the model. For example:
+- All models must include only getters for the `created_at` and `updated_at` fields (setters are not allowed). The return type for these getters must be string.
+- Default values for any fields in a record must be `defined` in the model, not in the migration.
 
 ```
      /**
@@ -29,6 +31,7 @@ The rules are divided into categories to address different aspects of the projec
 - Do not use any `PHP` code in the views, only the [blade directives][1] or `helpers`. if you don’t find a directive or helper for a functionality you need to implement in a view file, it is because that functionality should not be implemented in the view.
 - Each view created must extend from `'layout.app'`.
 - Each view must be `formatted` correctly. you can use the standard `HTML formatter` to do this.
+- If there are elements in the views that are `repeated` exactly the same `multiple times`, Laravel components must be used to avoid repetitive code.
 
 ### Controllers
 - Each controller file must follow the naming convention of `'TopicController.php'`, where `'Topic'` is replaced with the specific feature or module the controller manages. 
