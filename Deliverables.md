@@ -28,6 +28,6 @@ The project consists of the development of an online Colombian makeup store that
 
 <div align="center">
 
-![Architecture Diagram](https://i.postimg.cc/25L2rYRb/Diagrama-en-blanco.png)
+![Architecture Diagram](https://i.postimg.cc/HkBmGQ0v/Architecture-Diagram.png)
 
 </div>
