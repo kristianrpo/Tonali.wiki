@@ -1,11 +1,22 @@
 # Development workflow
-The project follows a branch-based workflow. Each branch represents a specific user story, feature, bug fix, or other code changes. Developers will create separate branches for each task to ensure isolation and maintain clean code.
+The project follows a `branch-based workflow`. Each branch represents a specific `user story`, `feature`, `bug fix`, or other code changes. Developers will create separate branches for each task to ensure isolation and maintain clean code.
 
 # Branch Structure
-The main branch contains the production-ready, stable code. All merges into the main branch must undergo a review process. Each feature or task is developed in its own branch, named according to a predefined convention (you can see the convention below). Additionally, commits made within the branches must follow the established commit conventions to ensure clarity and consistency in the project's history.
+The main branch contains the `production-ready`, stable code. All merges into the main branch must undergo a `review process`. Each feature or task is developed in its own branch, `named` according to a `predefined convention` (you can see the convention below). Additionally, `commits` made within the branches must follow the established `commit conventions` to ensure clarity and consistency in the project's history.
 
 # Code Review Process
-Before a branch can be merged into the main branch, it must pass a code review. A reviewer will ensure that code guidelines, programming rules and best practices are followed. The main branch is protected, meaning no direct commits or merges are allowed without review and approval. Once approved, the branch is merged into the main branch, ensuring a stable and functional codebase.
+Before a branch can be merged into the main branch, it must `pass a code review`. A reviewer will ensure that `code guidelines`, `programming rules` and `best practices` are followed. The main branch is `protected`, meaning no direct commits or merges are allowed without review and approval. Once `approved`, the branch is merged into the `main branch`, ensuring a stable and functional codebase.
+
+# Automated Notifications With P.A.
+To improve the development workflow, As an additional tool to support the review process, a Power Automate workflow has been set up externally. This workflow sends notifications to Microsoft Teams when the following events occur:
+- When a pull request (PR) is opened or closed and you are assigned as the reviewer.
+These notifications are sent to the inbox of the reviewer's, ensuring that reviewers are immediately informed when they need to review code or when the pull request is finalized. This automation keeps the team updated without manual intervention, enhancing communication and efficiency during the review process.
+
+<div align="center">
+<img src= "https://github.com/user-attachments/assets/291e69fb-7600-45fe-90af-9a1a3372e468" width = "800px" />
+</div>
+
+
 
 # Branch Guidelines
 A `correct nomenclature` of the `branches` makes it easier to find them and to relate them to the user stories established in the corresponding backlog or to the task in general.
