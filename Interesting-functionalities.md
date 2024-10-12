@@ -44,3 +44,9 @@ The implementation of the report review functionality is as follows:
 - **Interfaces**: `LanguageModel`, responsible for processing the AI model’s input and output.
 - **Services**: `OpenAIService`, which connects to the language model for managing reported reviews.
 
+### Personalized Product Recommendations Based on Colorimetry
+This feature allows users to receive personalized product recommendations based on their colorimetry profile, making it easier to find makeup products that best suit their needs and preferences. The recommendations are managed by an AI model that evaluates the user-provided information and suggests suitable products. 
+The implementation of this functionality is as follows:
+- **Controllers**: `ProductController`, the `recommend` function on line 73 invokes the function to fetch related products based on colorimetry.
+- **Interfaces**: `LanguageModel`, responsible for processing the AI model’s input and output.
+- **Services**: `OpenAIService`, which connects to the language model for managing product recommendations.
