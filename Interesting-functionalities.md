@@ -50,3 +50,4 @@ The implementation of this functionality is as follows:
 - **Controllers**: `ProductController`, the `recommend` function on line 73 invokes the function to fetch related products based on colorimetry.
 - **Interfaces**: `LanguageModel`, responsible for processing the AI model’s input and output.
 - **Services**: `OpenAIService`, which connects to the language model for managing product recommendations.
+- **Routes**: `/products/recommended`, defined on line 7 in `product/routes`.
