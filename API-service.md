@@ -99,7 +99,7 @@ curl -X GET http://34.71.100.126/public/api/products
 - If the response is 200, you will process a JSON with the list of products.
 - If there is an error, be sure to check the URL.
 
-### PHP example using cURL
+**PHP example using cURL**
 ```bash
 <?php
 
