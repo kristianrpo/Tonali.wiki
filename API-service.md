@@ -10,75 +10,138 @@ http://34.71.100.126/public/api/products
 # Available Endpoints
 
 ## List Products in Stock
+### Description
+This endpoint returns a list of products available in stock, i.e. those with a quantity greater than zero.
 
-- **URL:** `/api/products`
-- **HTTP Method:** `GET`
-- **Description:** Returns a list of products available in stock.
+### Endpoint
+```bash
+GET /api/products
+```
 
-**Request example:**
-
+### Request example
 ```bash
 GET http://34.71.100.126/public/api/products
 ```
 
-**Succesful Response (200):**
-
-```bash
+### Successful Response
+```php
 [
     {
         "id": 1,
-        "name": "Labial Mate",
-        "description": "Labial de larga duración",
+        "name": "Matte Lipstick",
+        "description": "Long lasting lipstick",
         "price": 35000,
         "stock_quantity": 20,
-        "url": "http://127.0.0.1:8000/products/1"
+        "url": "http://34.71.100.126/public/products/1"
     },
     {
         "id": 2,
-        "name": "Base Líquida",
-        "description": "Cobertura completa",
+        "name": "Liquid Base",
+        "description": "Complete coverage",
         "price": 80000,
         "stock_quantity": 10,
-        "url": "http://127.0.0.1:8000/products/2"
+        "url": "http://34.71.100.126/public/products/2"
     }
 ]
 ```
 
-**Status Codes:**
-- **200 OK:** Request successful.
-- **404 NOT FOUND:** No products in stock or the path is incorrect.
-- **500 INTERNAL ERROR SERVER:** Internal server error.
-
 ## Product Details
+### Description
+This endpoint returns the complete details of a specific product, uniquely identified by its ID. The information includes all relevant attributes of the product, such as its name, description, price, images, and any other associated features.
 
-- **URL:** `/api/products/{id}`
-- **HTTP Method:** `GET`
-- **Description:** Returns the details of a specific product, identified by its ID.
+### Endpoint
+```bash
+GET /api/products/{id}
+```
 
-**Required Parameters:**
-- **id**: The unique identifier of the product.
+### Query Parameters
 
-**Request example:**
+| Parameter  | Type      | Description                                                                | Required |
+|------------|-----------|----------------------------------------------------------------------------|-----------|
+| id         | Int       | Defines the id number of the product for which we want to see the details. | Yes     |
+
+
+### Request example
 ```bash
 GET http://34.71.100.126/public/api/products/1
 ```
 
-**Succesful Response (200):**
-```bash
+### Succesful Response
+```php
 {
   “id”: 1,
   “name”: “Matte Lipstick”,
   “description”: “Long lasting lipstick”,
   “price”: 35000,
   “stock_quantity”: 20,
-  “url”: “http://127.0.0.1:8000/products/1”
+  “url”: “http://34.71.100.126/public/products/1”
 }
 ```
 
-**Status Codes:**
-- **200 OK:** Successful request.
-- **404 NOT FOUND:** Product with the provided ID was not found.
-- **500 INTERNAL ERROR SERVER:** Internal server error.
+## Product Pagination
+### Description
+The API supports a dynamic pagination functionality that allows external customers to specify how many products they wish to receive per page. This facilitates the management of large volumes of data and optimizes request performance.
+
+### Endpoint
+```bash
+GET /api/products/paginate
+```
+
+### Query Parameters
+
+| Parameter  | Type      | Description                                                                                 | Required |
+|------------|-----------|---------------------------------------------------------------------------------------------|-----------|
+| per_page   | Int       | Defines the number of products to be displayed per page. If not sent, the default value is 10. | No     |
+| page       | Int       | Defines the page number. If not sent, the default value is 1.                               | No        |
+
+### Application Examples
+**No dynamic pagination (default values)**
+```bash
+GET /api/products/paginate
+```
+
+**With dynamic pagination**
+```bash
+GET /api/products/paginate?per_page=2
+```
+
+**With dynamic pagination and specifying page numbers**
+```bash
+GET /api/products/paginate?per_page=2&page=2
+```
+
+### Successful response
+```php
+{
+  “data": [
+    {
+      “id": 1,
+      “name": ‘Foundation’,
+      “price": 25000,
+      “url": ”http://34.71.100.126/public/products/1”
+    },
+    {
+      “id": 2,
+      “name": ‘Matte Red Lipstick’,
+      “price": 15000,
+      “url": ”http://34.71.100.126/public/products/2”
+    }
+  ],
+  “meta": {
+    “current_page": 2,
+    “last_page": 10,
+    “per_page": 2,
+    “total": 20
+  }
+}
+```
+
+### Fields in 'meta':
+**meta:** Pagination Information
+- **current_page:** Current page.
+- **last_page:** Last page available.
+- **per_page:** Number of products per page.
+- **total_products:** Total products available in stock.
 
 # How to Consume the API
 
@@ -100,7 +163,7 @@ curl -X GET http://34.71.100.126/public/api/products
 - If there is an error, be sure to check the URL.
 
 **PHP example using cURL**
-```bash
+```php
 <?php
 
 // Product API URL
@@ -133,7 +196,7 @@ $data = json_decode($response, true);
 After this, you can manage the data as you require.
 **Example:**
 
-```bash
+```php
 // Check if the response is valid
 if ($data && isset($data['data'])) {
   echo “List of available products:\n”;
